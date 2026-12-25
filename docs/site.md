@@ -2,7 +2,7 @@
 
 ## Stack
 
-Multi-page static site. Working file: `index.html` (landing page). Ocean Ember rebrand mock: `mock-index.html`. Sub-pages: `method.html`, `results.html`, `founder.html`, `fit.html`, `team.html`, `privacy.html`. Shared CSS lives in `main.css` (linked by all pages). Shared scroll behavior in `scroll-story.js`. School and fee reference data in `school-fees.js`, used by `start.html` and by both landing pages. No framework, self-hosted fonts only.
+Multi-page static site. Working file: `index.html` (landing page). Ocean Ember rebrand mock: `mock-index.html`. Sub-pages: `method.html`, `results.html`, `founder.html`, `fit.html`, `team.html`, `privacy.html`, `refund-policy.html`. Shared CSS lives in `main.css` (linked by all pages). Shared scroll behavior in `scroll-story.js`. School and fee reference data in `school-fees.js`, used by `start.html` and by both landing pages. No framework, self-hosted fonts only.
 
 **There is one build step, and it is the landing pages.** `lp/` and `iblp/` are generated from `index.html` by `tools/build-landing-pages.py` and must never be hand-edited. See [The landing pages are generated](#the-landing-pages-are-generated) below.
 
@@ -354,6 +354,12 @@ Rajat Sethi and Rajiv Gupta moved out of the old `.team-support-stack` and into 
 Three values in it are business facts rather than code facts, and they are the ones to re-check before the page is treated as final: the Grievance Officer named in section 15, the mailbox at `privacy@blueoceanedu.com`, and the retention periods in section 8 (24 months for an enquiry, three years after the final application cycle for a client file).
 
 The consent line under both consultation forms links here, in `start.html` and in `tools/landing-hero.html`. `privacy.html` is in `SITE_PAGES` in `tools/build-landing-pages.py`, so the footer link on `lp/` and `iblp/` is rewritten absolute; the form's link is rewritten the same way.
+
+### `refund-policy.html` — Refund and Cancellation Policy
+
+Same type and footer as `privacy.html`, with a plain title header, seven sections, no contents list, no dates and no CTA. The footer link sits beside the privacy link on every root page and on the generated landing pages.
+
+The position is that fees are not refundable once paid, because the work is made for one student and the team is contracted for the term. Section 6 returns money paid by mistake. The version live on the day a family pays is the one that applies.
 
 ## The counsel wall
 

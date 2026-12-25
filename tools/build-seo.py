@@ -605,6 +605,18 @@ PAGES = [
         "page_type": "WebPage",
         "og_type": "article",
     },
+    {
+        "file": "refund-policy.html",
+        "path": "/refund-policy",
+        "crumb": "Refund and Cancellation Policy",
+        "title": "Refund and Cancellation Policy | Blue Ocean Education",
+        "description":
+            "Blue Ocean Education's policy on refunds, cancellations and "
+            "returns. Fees are not refundable once paid, because each "
+            "programme is built and staffed for one student.",
+        "page_type": "WebPage",
+        "og_type": "article",
+    },
     # Reached only after a booking, and it carries a newsletter form and a
     # resource list rather than anything a search result should land on.
     # `follow` rather than `none` so the links out of it still pass.

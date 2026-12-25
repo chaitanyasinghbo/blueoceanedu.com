@@ -53,6 +53,7 @@ PAGES = [
     ("team.html",    "/team",     "0.8",  "monthly"),
     ("start.html",   "/start",    "0.7",  "monthly"),
     ("privacy.html", "/privacy",  "0.3",  "yearly"),
+    ("refund-policy.html", "/refund-policy", "0.3", "yearly"),
 ]
 
 
