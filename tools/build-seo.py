@@ -573,8 +573,8 @@ PAGES = [
     {
         "file": "team.html",
         "path": "/team",
-        "crumb": "Team",
-        "title": "The Team and Board of Advisors | Blue Ocean Education",
+        "crumb": "About",
+        "title": "About the Team and Board of Advisors | Blue Ocean Education",
         "description":
             "Four people on every file, led by founder Dr. Sanjay Kumar, over "
             "a board of advisors drawn from Harvard, MIT and LSE.",

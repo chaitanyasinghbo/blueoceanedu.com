@@ -319,7 +319,9 @@ The list carries **two scales**. Desktop runs 18px name over 15.5px body in a 42
 
 The page previously carried the full landing-page stack below the form: numbers proof, the seven-pillar services story, the outcomes carousel, founder, counsel wall, admits wall, and right fit. All of it was removed, along with `scroll-story.js` and the inline reveal, bar-chart, sticky-services, sticky-CTA, and carousel scripts, which now have nothing to observe. A visitor who has already clicked Get Started does not need the pitch re-run at them. Those sections still ship on `index.html`, which is where they belong. Do not re-add them here.
 
-### `team.html` — Team
+### `team.html` — About
+
+The page is called About in every menu, footer and title since 25 Dec 2026. The file and the URL are still `team.html` and `/team`, so older links keep working. The line naming Sohum Global Education (OPC) Pvt. Ltd. sits in the header here and on `refund-policy.html`.
 
 1. Page header
 2. Team section (`id="team"`) — **Dr. Sanjay alone**, in a full-width horizontal card (`.team-people-grid.is-solo` + `.team-founder.is-wide`, portrait left, copy right)
