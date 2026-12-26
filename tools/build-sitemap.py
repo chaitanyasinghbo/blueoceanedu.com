@@ -50,7 +50,7 @@ PAGES = [
     ("results.html", "/results",  "0.9",  "monthly"),
     ("founder.html", "/founder",  "0.9",  "monthly"),
     ("fit.html",     "/fit",      "0.8",  "monthly"),
-    ("team.html",    "/team",     "0.8",  "monthly"),
+    ("team.html",    "/about",    "0.8",  "monthly"),
     ("start.html",   "/start",    "0.7",  "monthly"),
     ("privacy.html", "/privacy",  "0.3",  "yearly"),
     ("refund-policy.html", "/refund-policy", "0.3", "yearly"),

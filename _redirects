@@ -1,0 +1,5 @@
+# The About page is built in team.html and served at /about.
+# Old /team links forward to it, so nothing already shared breaks.
+/team /about 301
+/team.html /about 301
+/about /team 200

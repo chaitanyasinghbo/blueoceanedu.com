@@ -321,7 +321,7 @@ The page previously carried the full landing-page stack below the form: numbers 
 
 ### `team.html` — About
 
-The page is called About in every menu, footer and title since 25 Dec 2026. The file and the URL are still `team.html` and `/team`, so older links keep working. The line naming Sohum Global Education (OPC) Pvt. Ltd. sits in the header here and on `refund-policy.html`.
+The page is called About in every menu, footer and title since 25 Dec 2026. The file is still `team.html`, but the URL is `/about`. `_redirects` serves the file there and forwards `/team` and `/team.html` to it, so older links keep working. The line naming Sohum Global Education (OPC) Pvt. Ltd. sits in the header here and on `refund-policy.html`.
 
 1. Page header
 2. Team section (`id="team"`) — **Dr. Sanjay alone**, in a full-width horizontal card (`.team-people-grid.is-solo` + `.team-founder.is-wide`, portrait left, copy right)

@@ -572,7 +572,7 @@ PAGES = [
     },
     {
         "file": "team.html",
-        "path": "/team",
+        "path": "/about",
         "crumb": "About",
         "title": "About the Team and Board of Advisors | Blue Ocean Education",
         "description":
